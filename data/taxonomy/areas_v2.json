@@ -1,0 +1,613 @@
+{
+  "taxonomy": "therapist-matching-areas",
+  "version": "2.0",
+  "language": "en",
+  "notes": [
+    "Areas, definitions, groups and example sentences were written for this project. They are not a validated instrument.",
+    "10 English example sentences per area, under prototypes. X1 No clear match has none by design.",
+    "The project does not detect risk. Suicidal thoughts, self-harm and ongoing violence have no area."
+  ],
+  "groups": [
+    "Feelings and fears",
+    "Habits and body",
+    "Closest relationships",
+    "Other people and loss",
+    "Daily life and change",
+    "Me and my direction"
+  ],
+  "areas": [
+    {
+      "id": "A01",
+      "group": "Feelings and fears",
+      "name": "Low mood and no energy",
+      "definition": "Feeling down, empty or hopeless for weeks, with little drive or pleasure in anything.",
+      "prototypes": [
+        "I feel down almost every day and I can't shake it off",
+        "Nothing gives me pleasure anymore",
+        "I wake up already exhausted and have no energy to do anything",
+        "My head is full of negative thoughts about everything",
+        "I want to stop feeling so empty inside",
+        "I've lost interest in things I used to love",
+        "I'd like to get my motivation back",
+        "Everything feels pointless and grey",
+        "I can barely get out of bed in the morning",
+        "I keep thinking that nothing will ever get better"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A02",
+      "group": "Feelings and fears",
+      "name": "Worry and constant tension",
+      "definition": "A mind that won't stop worrying and a body that stays tense, even when there is time to rest.",
+      "prototypes": [
+        "I'm anxious all the time, even when nothing is wrong",
+        "I can never switch off",
+        "I'm always tense and on edge",
+        "Even on holiday I can't unwind",
+        "My body is constantly tense",
+        "I'd like to learn breathing or relaxation techniques",
+        "I keep imagining everything that could go wrong",
+        "My shoulders and jaw are tight from morning to night",
+        "As soon as one worry is gone, another one takes its place",
+        "I can't sit still without feeling I should be worrying about something"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A03",
+      "group": "Feelings and fears",
+      "name": "Panic and strong fears",
+      "definition": "Sudden waves of panic, or a strong fear of one thing, such as flying, driving, lifts or needles, that leads to avoiding it.",
+      "prototypes": [
+        "I get panic attacks out of nowhere and feel like I can't breathe",
+        "I avoid crowded places because I'm afraid I'll lose control",
+        "I want to stop being afraid of flying",
+        "My heart races and I'm sure something terrible is about to happen",
+        "I'm scared to drive since I had a panic attack on the motorway",
+        "I want to learn to handle my anxiety instead of running away from it",
+        "Out of the blue my chest tightens and I think I'm dying",
+        "I won't get on a plane, so we never go far on holiday",
+        "I can't go near dogs without freezing",
+        "I'm so scared of the next attack that I hardly leave the house"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A04",
+      "group": "Feelings and fears",
+      "name": "Fear of being judged",
+      "definition": "Dreading how others will see you: speaking up, presentations, oral exams, meeting new people.",
+      "prototypes": [
+        "I'm terrified of speaking in front of other people",
+        "I'd like to feel less anxious in social situations",
+        "I worry so much about what others think that I avoid meeting people",
+        "I blush and lose my words when everyone looks at me",
+        "I rehearse what to say before every phone call",
+        "I turn down invitations because I'm sure people will find me boring",
+        "I feel sick for days before I have to give a talk",
+        "I can't eat in front of other people",
+        "After every conversation I go over what I said wrong",
+        "I keep my camera off because I hate being watched"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A05",
+      "group": "Feelings and fears",
+      "name": "Anger and overwhelming feelings",
+      "definition": "Outbursts, tears or numbness: feelings that take over, or that can't be reached at all.",
+      "prototypes": [
+        "I explode over little things and regret it later",
+        "My emotions overwhelm me",
+        "I want to learn to handle my anger",
+        "I can't control my reactions when I'm upset",
+        "I bottle up my feelings until I burst",
+        "My mood changes very quickly",
+        "I'd like to express my emotions in a healthy way",
+        "I cry for no reason and can't stop",
+        "I don't know what I'm feeling most of the time",
+        "I want to stay calm when someone provokes me"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A06",
+      "group": "Feelings and fears",
+      "name": "After something frightening",
+      "definition": "An accident, an assault, abuse or a disaster is over, but nightmares, sudden memories or constant alertness remain.",
+      "prototypes": [
+        "I keep reliving the accident as if it were happening again",
+        "I have nightmares about what happened to me",
+        "Since the assault I always feel on guard",
+        "I want to finally process what I went through as a child",
+        "Certain smells or sounds bring me right back to that moment",
+        "I avoid anything that reminds me of that day",
+        "I'd like to stop being haunted by my past experiences",
+        "After the earthquake I can't feel safe anywhere",
+        "I was abused when I was young and it still affects me",
+        "I go numb whenever I think about what happened"
+      ],
+      "flags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "A07",
+      "group": "Habits and body",
+      "name": "Unwanted thoughts and rituals",
+      "definition": "Upsetting thoughts that keep returning, and checking, washing or counting to make them go away.",
+      "prototypes": [
+        "I have to check that the door is locked again and again before I can leave",
+        "Unwanted thoughts pop into my head and I can't get rid of them",
+        "I wash my hands so often that my skin is raw",
+        "If I don't do things in a certain order I feel something bad will happen",
+        "I want to stop counting and checking everything",
+        "Disturbing images come into my mind and I feel I have to cancel them out",
+        "My rituals take hours every day",
+        "I'd like to be free of thoughts that scare me but make no sense",
+        "I keep asking for reassurance even though I know the answer",
+        "Everything has to be perfectly symmetrical or I can't settle"
+      ],
+      "flags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "A08",
+      "group": "Habits and body",
+      "name": "Drinking, drugs and other hard-to-stop habits",
+      "definition": "Losing control over alcohol, drugs, medicines, gambling, gaming, porn or time online.",
+      "prototypes": [
+        "I drink every evening to calm down and I can't stop",
+        "I want to quit smoking weed but I always go back to it",
+        "I've tried to stop using cocaine many times",
+        "I need help to get through withdrawal",
+        "I can't control how much I drink when I go out",
+        "I want to stop gambling away my salary",
+        "I take pills to feel better and now I depend on them",
+        "My drinking is ruining my relationships",
+        "I'd like to stay sober for good",
+        "I spend hours online and can't stop even when I want to"
+      ],
+      "flags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "A09",
+      "group": "Habits and body",
+      "name": "Eating and weight",
+      "definition": "Bingeing, restricting, vomiting, or a daily struggle with food and weight.",
+      "prototypes": [
+        "I binge and then feel terribly guilty",
+        "I count every calorie and I'm afraid of gaining weight",
+        "After eating I sometimes make myself throw up",
+        "I want to have a normal relationship with food",
+        "I skip meals to feel in control",
+        "I've been trying to lose weight for years and always fail",
+        "I eat when I'm stressed, even when I'm not hungry",
+        "I'd like to stop thinking about food all day",
+        "My weight keeps going up and I feel ashamed",
+        "I want to eat without feeling guilty"
+      ],
+      "flags": [
+        "specialist",
+        "gp_note"
+      ]
+    },
+    {
+      "id": "A10",
+      "group": "Habits and body",
+      "name": "Sleep",
+      "definition": "Trouble falling asleep, waking in the night, nights out of rhythm, or relying on something to sleep.",
+      "prototypes": [
+        "I can't fall asleep at night",
+        "I wake up at three in the morning and lie awake for hours",
+        "I want to sleep through the night again",
+        "My mind keeps racing when I go to bed",
+        "I've been sleeping only four hours a night for months",
+        "I'd like to stop depending on sleeping pills",
+        "I sleep all day and stay awake all night",
+        "I'm exhausted because my sleep is so poor",
+        "I dread going to bed because I know I won't sleep",
+        "I want a regular sleep routine"
+      ],
+      "flags": [
+        "gp_note"
+      ]
+    },
+    {
+      "id": "A11",
+      "group": "Habits and body",
+      "name": "Sex and desire",
+      "definition": "Little or no desire, pain, performance worries or shame around sex.",
+      "prototypes": [
+        "I've lost all sexual desire",
+        "Sex is painful for me",
+        "I have trouble getting or keeping an erection",
+        "I feel anxious about sex and avoid it",
+        "I want to enjoy my sexuality without shame",
+        "I can't reach orgasm",
+        "I'm worried about my sexual performance",
+        "I feel blocked whenever sex comes up",
+        "I have sexual urges I feel I can't control",
+        "I want to understand what I really want sexually"
+      ],
+      "flags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "A12",
+      "group": "Habits and body",
+      "name": "Illness and pain",
+      "definition": "Living with ongoing pain, a serious diagnosis or a long-term condition, or facing treatment.",
+      "prototypes": [
+        "I live with chronic pain and it's taking over my life",
+        "I was diagnosed with a chronic illness and I'm struggling to accept it",
+        "My back pain makes everything harder",
+        "I want to learn to live with my illness",
+        "Constant headaches are wearing me down",
+        "Since my cancer treatment I don't know how to cope",
+        "My body keeps letting me down",
+        "I'd like to manage my pain better",
+        "Living with diabetes is exhausting",
+        "My health problems make me feel helpless"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A13",
+      "group": "Closest relationships",
+      "name": "Life with a partner",
+      "definition": "Arguments, distance, jealousy, broken trust or doubts in a relationship that is still going on.",
+      "prototypes": [
+        "My partner and I argue about everything",
+        "I want to improve communication with my husband",
+        "We don't have sex anymore and it's hurting our relationship",
+        "I don't know if I still love my girlfriend",
+        "I feel my partner doesn't understand me",
+        "My wife cheated on me and I don't know if we can recover",
+        "I'd like our relationship to feel close again",
+        "I get very jealous of my partner",
+        "I expect too much from my boyfriend and then I'm disappointed",
+        "We've been together for years but we live like roommates"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A14",
+      "group": "Closest relationships",
+      "name": "Separation and divorce",
+      "definition": "Deciding to separate, getting over an ex, or rebuilding daily life after a relationship ends.",
+      "prototypes": [
+        "Our family is falling apart after the divorce",
+        "My husband and I have decided to split up",
+        "I can't stop thinking about my ex",
+        "She left me three months ago and I still check her profile every day",
+        "I don't know how to tell the kids that we're separating",
+        "After fifteen years together I have to learn to live on my own",
+        "I want to leave him but I'm scared of what comes next",
+        "Every handover of the children turns into a fight with my ex",
+        "The divorce is dragging on and wearing me out",
+        "I still hope we'll get back together, even though it's over"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A15",
+      "group": "Closest relationships",
+      "name": "Pregnancy, children and home life",
+      "definition": "Expecting or trying for a baby, the first months with one, raising children or teenagers, stepfamilies, tension at home.",
+      "prototypes": [
+        "I don't know how to handle my teenage son",
+        "Becoming a parent has turned my life upside down",
+        "There's constant tension at home",
+        "My kids and I keep fighting",
+        "Bringing two families together has been really hard",
+        "I feel overwhelmed by raising a baby",
+        "I'd like more peace in our household",
+        "I worry I'm repeating my parents' mistakes with my own kids",
+        "We've been trying for a baby for two years and every month is a disappointment",
+        "I'm pregnant and I don't feel happy about it the way everyone expects"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A16",
+      "group": "Closest relationships",
+      "name": "Childhood and the family I grew up in",
+      "definition": "Ties with parents and siblings today, and what growing up in that family still does to you.",
+      "prototypes": [
+        "Every conversation with my mother ends in a fight",
+        "I still feel guilty towards my parents",
+        "I want to become more independent from my family",
+        "My father never showed me any affection",
+        "I haven't spoken to my brother in years",
+        "My parents still treat me like a child",
+        "I grew up in a chaotic family and it still affects me",
+        "I'd like to make peace with my father",
+        "I feel responsible for my parents' happiness",
+        "I want to understand how my childhood shaped me"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A17",
+      "group": "Closest relationships",
+      "name": "Trusting and letting people in",
+      "definition": "Pulling away when someone gets close, fear of being hurt, or choosing partners who are never really there.",
+      "prototypes": [
+        "As soon as someone gets close, I push them away",
+        "I find it hard to trust people",
+        "I struggle to open up emotionally",
+        "I'm afraid of being hurt if I let someone in",
+        "I've been single for years and want to change that",
+        "I want deeper, more meaningful relationships",
+        "I test people until they leave me",
+        "I always fall for people who don't want anything serious",
+        "I keep my partner at arm's length without knowing why",
+        "I'm always waiting for the people I love to walk away"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A18",
+      "group": "Other people and loss",
+      "name": "Loneliness and finding friends",
+      "definition": "Having few people to talk to, feeling alone in company, or not knowing how to meet people.",
+      "prototypes": [
+        "I feel lonely even when I'm with other people",
+        "I have no one to talk to",
+        "I spend most evenings completely alone",
+        "I'd like to feel less isolated",
+        "I'd like to have more friends",
+        "I'd like to meet people and build real connections",
+        "I don't know how to get to know new people",
+        "My phone never rings at the weekend",
+        "Everyone seems to have a group of friends except me",
+        "I work from home and can go days without speaking to anyone"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A19",
+      "group": "Other people and loss",
+      "name": "Conflicts at work or with friends",
+      "definition": "Trouble with a boss, colleagues, friends, neighbours or flatmates: clashes, exclusion, unfair treatment.",
+      "prototypes": [
+        "I have constant conflicts with my boss",
+        "My best friend and I have drifted apart",
+        "I feel excluded by my colleagues",
+        "The man next door and I fight about every little noise",
+        "One of my friendships has become toxic",
+        "My flatmates make my life difficult",
+        "I want to repair my relationship with a close friend",
+        "I feel used by my friends",
+        "Working with my team is a nightmare",
+        "I'd like better relationships with the people at work"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A20",
+      "group": "Other people and loss",
+      "name": "Saying no and speaking up",
+      "definition": "Always pleasing or rescuing others, giving in, or not daring to ask for what you need.",
+      "prototypes": [
+        "I can't say no to people",
+        "Everyone takes advantage of my kindness",
+        "I never stand up for myself at work",
+        "I'm afraid of conflict so I always give in",
+        "I'd like to express my opinion without feeling guilty",
+        "I always put others' needs before my own",
+        "I let people walk all over me",
+        "I find it impossible to ask for what I need",
+        "I want to feel I have the right to defend myself",
+        "I say yes and then regret it straight away"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A21",
+      "group": "Other people and loss",
+      "name": "Losing someone",
+      "definition": "Mourning a person who has died, including a pregnancy or a baby, recently or long ago.",
+      "prototypes": [
+        "Since my father died I can't move on",
+        "I lost my wife last year and miss her every day",
+        "I want to cope with the loss of my mother",
+        "My best friend passed away and I feel empty",
+        "I can't accept that my baby died",
+        "My husband died and the house feels unbearably quiet",
+        "It's been three years since my sister died and I still cry every day",
+        "I had a miscarriage and nobody talks about it",
+        "I never got to say goodbye to my grandfather",
+        "I still lay the table for two, although he's gone"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A22",
+      "group": "Daily life and change",
+      "name": "Work and exhaustion",
+      "definition": "Too much pressure, long hours, burnout, an unhappy job, or losing one.",
+      "prototypes": [
+        "I'm completely stressed out by work",
+        "I can't keep up with everything I have to do",
+        "I'm unhappy in my job and don't know what to do",
+        "I'd like to reduce the stress in my daily life",
+        "I answer emails until midnight and still fall behind",
+        "I was made redundant and I don't know what to do with myself",
+        "On Sunday evenings I already dread Monday",
+        "I'm burnt out and can't face going back to the office",
+        "My workload keeps growing and nobody helps",
+        "I've lost all interest in a job I used to love"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A23",
+      "group": "Daily life and change",
+      "name": "Studying and exams",
+      "definition": "Pressure at school or university, falling behind, or thinking about dropping out.",
+      "prototypes": [
+        "My studies are overwhelming me",
+        "The pressure at university is too much",
+        "I'm two years behind with my exams",
+        "I study all day and nothing stays in my head",
+        "I'm thinking of dropping out of university",
+        "I failed the same exam three times",
+        "My parents pay for my degree and I'm scared of letting them down",
+        "I haven't been to a lecture in weeks",
+        "I don't know if I chose the right course",
+        "Exam season makes me feel ill"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A24",
+      "group": "Daily life and change",
+      "name": "Money, housing and practical worries",
+      "definition": "Debts, rent, an insecure home, paperwork or legal trouble.",
+      "prototypes": [
+        "I'm at risk of losing my home",
+        "Worrying about rent keeps me up at night",
+        "I don't know how to make it to the end of the month",
+        "I owe money and I'm afraid to open my post",
+        "We can't find a flat we can afford",
+        "I'm in the middle of a court case and it never leaves my mind",
+        "My benefits were cut and I can't pay the bills",
+        "I have to keep moving from one sofa to another",
+        "The paperwork has piled up so much that I can't face it",
+        "I lie about how bad our finances are"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A25",
+      "group": "Daily life and change",
+      "name": "Moving and big life changes",
+      "definition": "A new city or country, retirement, children leaving home: life has changed and nothing feels familiar yet.",
+      "prototypes": [
+        "Since moving here I don't know anyone",
+        "I moved abroad for work and nothing feels like home",
+        "Since I retired my days have no shape",
+        "My youngest has moved out and the house feels too big",
+        "So much has changed this year that I can't find my feet",
+        "I miss my old life and my old city",
+        "I don't understand how things work in this country yet",
+        "We moved to a village and I regret it every day",
+        "I've just left the army and ordinary life feels strange",
+        "Everything I was used to is suddenly gone"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A26",
+      "group": "Daily life and change",
+      "name": "Routines and getting started",
+      "definition": "Putting things off, losing track of time, empty days, or wanting to get active and pick up hobbies again.",
+      "prototypes": [
+        "I want to manage my time better",
+        "I always run out of time and miss deadlines",
+        "I have no hobbies and don't know what to do with my free time",
+        "I want to start exercising regularly",
+        "I spend all my weekends on the sofa",
+        "I want to do more things I enjoy in my free time",
+        "I used to play sports and I'd like to get back to it",
+        "My free time feels empty and unstructured",
+        "I'd like to go out more instead of staying home",
+        "I put off everything important until the last minute"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A27",
+      "group": "Me and my direction",
+      "name": "Self-worth and how I look",
+      "definition": "Harsh self-criticism, comparing yourself with others, or feeling ashamed of yourself or your body.",
+      "prototypes": [
+        "I feel inferior to everyone else",
+        "I'm constantly criticising myself",
+        "I never feel good enough",
+        "I don't believe in my own abilities",
+        "I want to like myself more",
+        "I compare myself to others all the time",
+        "I feel ashamed of who I am",
+        "I'd like to stop putting myself down",
+        "I don't like how I look and it bothers me",
+        "I want to feel at ease with myself and my body"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A28",
+      "group": "Me and my direction",
+      "name": "Perfectionism and control",
+      "definition": "Nothing is ever good enough: redoing work, fearing mistakes, being unable to hand things over.",
+      "prototypes": [
+        "I have to do everything perfectly",
+        "I can't delegate and end up doing everything myself",
+        "I'm afraid of failing so I never start",
+        "I feel I have to control everything",
+        "If it isn't perfect I start all over again",
+        "I check every email ten times before I send it",
+        "One small mistake ruins my whole day",
+        "I can't hand in my work because it's never finished enough",
+        "Other people say it's great, but I only see the flaws",
+        "I redo what others have done because it isn't up to my standard"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A29",
+      "group": "Me and my direction",
+      "name": "Direction and meaning",
+      "definition": "Not knowing what you want, facing a hard choice, or asking what your life is for, with or without faith.",
+      "prototypes": [
+        "My life feels meaningless",
+        "I'm searching for a sense of purpose",
+        "Religion used to guide me and now I don't know what to believe",
+        "I don't know what I really want",
+        "I always do what others expect, never what I want",
+        "I'd like to live the life I want, not the one I ended up with",
+        "I don't know where my life is going",
+        "I'm at a crossroads and need to rethink my future",
+        "I'm turning forty and wondering what I've done with my life",
+        "I can't make decisions, even small ones"
+      ],
+      "flags": []
+    },
+    {
+      "id": "A30",
+      "group": "Me and my direction",
+      "name": "Being myself and belonging",
+      "definition": "Questions about sexual orientation or gender, coming out, living between cultures, or being treated worse for who you are.",
+      "prototypes": [
+        "I think I'm gay and I haven't told anyone",
+        "I don't know how to come out to my family",
+        "The gender I was given at birth doesn't feel like mine",
+        "I'm starting to transition and I'm scared of how people will react",
+        "At home I speak one language, outside another, and I belong to neither world",
+        "People treat me differently because of the colour of my skin",
+        "I hide my boyfriend from my colleagues because I'm a man",
+        "I'm not sure whether I like men, women or both",
+        "I get insulted on the street because of my headscarf",
+        "My parents want me to marry within our community and I don't"
+      ],
+      "flags": []
+    },
+    {
+      "id": "X1",
+      "group": null,
+      "name": "No clear match",
+      "definition": "Sentences that match no area above its threshold.",
+      "prototypes": [],
+      "flags": [
+        "human_review"
+      ]
+    }
+  ]
+}

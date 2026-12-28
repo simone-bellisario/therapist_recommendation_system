@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "language": "en",
+  "notes": [
+    "Therapist profiles and patient preferences refer to approaches by name, exactly as written here.",
+    "Descriptions are written for patients, for this project."
+  ],
+  "approaches": [
+    {
+      "id": "cbt",
+      "name": "CBT",
+      "description": "Cognitive behavioural therapy: looks at how thoughts, feelings and actions affect each other, and practises new ways of responding."
+    },
+    {
+      "id": "act",
+      "name": "ACT",
+      "description": "Acceptance and commitment therapy: helps you make room for difficult thoughts and feelings while acting on what matters to you."
+    },
+    {
+      "id": "systemic_relational",
+      "name": "Systemic-relational",
+      "description": "Looks at difficulties in the context of your relationships, such as your family or your partner."
+    },
+    {
+      "id": "psychodynamic",
+      "name": "Psychodynamic",
+      "description": "Explores how past experiences and less conscious feelings shape your life and relationships today."
+    },
+    {
+      "id": "humanistic",
+      "name": "Humanistic",
+      "description": "Offers an accepting, non-judgemental space to understand yourself better and grow at your own pace."
+    },
+    {
+      "id": "emdr",
+      "name": "EMDR",
+      "description": "Eye movement desensitisation and reprocessing: uses guided eye movements or similar stimulation to make distressing memories less intense."
+    },
+    {
+      "id": "motivational_interviewing",
+      "name": "Motivational interviewing",
+      "description": "A collaborative conversation that helps you find your own reasons to change, for example a habit you feel unsure about."
+    },
+    {
+      "id": "schema_therapy",
+      "name": "Schema therapy",
+      "description": "Works on long-standing patterns, often formed in childhood, that keep repeating in your life."
+    },
+    {
+      "id": "gestalt",
+      "name": "Gestalt",
+      "description": "Focuses on what you feel and do in the present moment, often through practical exercises in the session."
+    },
+    {
+      "id": "transactional_analysis",
+      "name": "Transactional analysis",
+      "description": "Looks at how you communicate with others and at the roles and life patterns you learned early on."
+    },
+    {
+      "id": "brief_strategic",
+      "name": "Brief strategic",
+      "description": "Short, focused therapy that uses practical tasks to change what keeps a specific problem going."
+    }
+  ]
+}

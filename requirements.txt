@@ -1,0 +1,10 @@
+# CPU-only torch on Linux and Windows: the +cpu builds on this index win over the default
+# CUDA builds. macOS builds never include CUDA, so there the line changes nothing.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit
+numpy
+PyYAML
+sentence-transformers
+spacy
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

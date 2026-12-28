@@ -1,0 +1,1567 @@
+{
+  "version": "1.2",
+  "taxonomy_version": "areas_v2.0",
+  "notes": [
+    "All therapists and cases are synthetic, written for this prototype.",
+    "Ages and years of experience are computed at run time from birth_year and career_start_year.",
+    "practice.refer_on_areas: taxonomy areas tagged by hand from refer_on. Parts that the areas cannot express, such as severe depression, couples work or domestic violence, are not tagged; see DECISIONS.md."
+  ],
+  "therapists": [
+    {
+      "id": "T001",
+      "display_name": "Giulia Rinaldi",
+      "is_psychotherapist": true,
+      "birth_year": 1982,
+      "gender": "female",
+      "career_start_year": 2012,
+      "approaches": [
+        "CBT",
+        "ACT"
+      ],
+      "practice": {
+        "settings": "Eight years in a public outpatient mental health service, then four years in private practice. I also ran stress-management groups in a large company for two years.",
+        "populations": "Mostly adults aged 25 to 50; many professionals in demanding jobs, some university students.",
+        "frequent_work": "In the last three years most of my cases involved work stress and burnout, sleep problems, and anxiety in social or performance situations.",
+        "strongest_work": "Clients who are high achievers and exhausted: we usually make clear progress within 12 to 16 sessions, working on perfectionism, boundaries at work and recovery routines.",
+        "refer_on": "Severe eating difficulties and active substance dependence, which I refer to specialised colleagues.",
+        "refer_on_areas": [
+          "A09",
+          "A08"
+        ]
+      },
+      "cases": [
+        {
+          "case_id": "T001-C001",
+          "year": 2023,
+          "presenting_concern": "Woman in her thirties, recently promoted to team lead, sleeping four hours a night and having panic-like episodes before meetings.",
+          "context": "Long working hours, a newborn at home, little support from her manager.",
+          "work_done": "Psychoeducation on stress and sleep, cognitive work on perfectionism and the fear of being exposed as inadequate, practice in setting limits with her manager.",
+          "course": "The turning point came around session six, when she negotiated a reduced workload. Sleep improved first, then the episodes before meetings.",
+          "outcome_description": "Sleeping six to seven hours, no episodes in the last two months, feels confident leading her team.",
+          "areas": [
+            "A22",
+            "A10",
+            "A04",
+            "A28"
+          ],
+          "sessions": 14,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T001-C002",
+          "year": 2022,
+          "presenting_concern": "Man in his forties, IT consultant, emotionally flat and exhausted, thinking about quitting his job.",
+          "context": "Years of overtime, fully remote work, few contacts outside work.",
+          "work_done": "Values clarification, activity scheduling, gradual reintroduction of hobbies, clear limits on working hours.",
+          "course": "He took two weeks off around session five; after that his energy returned step by step.",
+          "outcome_description": "Back at work with reduced hours, plays football again, no longer feels empty.",
+          "areas": [
+            "A22",
+            "A01",
+            "A26"
+          ],
+          "sessions": 16,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T001-C003",
+          "year": 2024,
+          "presenting_concern": "University student in her final year, blanking out during oral exams.",
+          "context": "Strong family pressure to finish on time.",
+          "work_done": "Exposure through mock exams, cognitive restructuring of catastrophic thoughts, study planning.",
+          "course": "She passed her first mock oral exam at session eight, which changed how she saw herself.",
+          "outcome_description": "Passed her remaining exams; anxiety is still present but manageable.",
+          "areas": [
+            "A04",
+            "A23"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T001-C004",
+          "year": 2021,
+          "presenting_concern": "Nurse in her fifties unable to sleep after night shifts.",
+          "context": "Rotating shifts and the start of menopause.",
+          "work_done": "Cognitive behavioural work on insomnia: sleep restriction, stimulus control, wind-down routine.",
+          "course": "Sleep efficiency improved clearly by the fourth week.",
+          "outcome_description": "Sleeps about six and a half hours, feels rested on most days.",
+          "areas": [
+            "A10",
+            "A22"
+          ],
+          "sessions": 8,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T001-C005",
+          "year": 2023,
+          "presenting_concern": "Lawyer in his thirties rewriting documents many times and missing deadlines.",
+          "context": "On track for partnership in a competitive firm.",
+          "work_done": "Behavioural experiments with 'good enough' work, self-compassion exercises, time planning.",
+          "course": "Progress was slow, with a setback during a major case, but he kept practising.",
+          "outcome_description": "Delivers on time, checks documents twice instead of six times.",
+          "areas": [
+            "A28",
+            "A22"
+          ],
+          "sessions": 18,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T001-C006",
+          "year": 2022,
+          "presenting_concern": "Man in his late twenties terrified of presentations in his new sales job.",
+          "context": "First job after university, frequent client meetings.",
+          "work_done": "Graded exposure, video feedback, work on self-focused attention.",
+          "course": "Each successful presentation lowered his anxiety a little more.",
+          "outcome_description": "Gives presentations with mild nervousness and no avoidance.",
+          "areas": [
+            "A04"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T001-C007",
+          "year": 2024,
+          "presenting_concern": "Manager in her forties overwhelmed by stress and arguing with her partner.",
+          "context": "Demanding job and two young children.",
+          "work_done": "Initial assessment and first stress-management steps.",
+          "course": "She stopped coming after three sessions because of time pressure.",
+          "outcome_description": "No measurable change.",
+          "areas": [
+            "A22",
+            "A13"
+          ],
+          "sessions": 3,
+          "ending": "dropout",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T001-C008",
+          "year": 2023,
+          "presenting_concern": "Man in his thirties drinking heavily every evening to unwind from work.",
+          "context": "High-pressure finance job.",
+          "work_done": "Assessment of drinking and motivation; referral to an addiction service.",
+          "course": "Referred after two sessions, as agreed with him.",
+          "outcome_description": "Started treatment at the addiction service.",
+          "areas": [
+            "A08",
+            "A22"
+          ],
+          "sessions": 2,
+          "ending": "referred",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T002",
+      "display_name": "Marco Bassi",
+      "is_psychotherapist": true,
+      "birth_year": 1975,
+      "gender": "male",
+      "career_start_year": 2004,
+      "approaches": [
+        "Systemic-relational"
+      ],
+      "practice": {
+        "settings": "Ten years in a public family counselling centre, then private practice focused on couples and families.",
+        "populations": "Couples aged 30 to 60 and families with adolescents.",
+        "frequent_work": "Recurring couple conflict, recovery after infidelity, separation, parenting teenagers and blended families.",
+        "strongest_work": "Couples stuck in the same argument for years, and families where a teenager's behaviour signals tension in the whole family.",
+        "refer_on": "Situations of domestic violence, which I refer to specialised services, and individual cases of severe depression.",
+        "refer_on_areas": []
+      },
+      "cases": [
+        {
+          "case_id": "T002-C001",
+          "year": 2022,
+          "presenting_concern": "Couple in their forties arguing constantly about money and in-laws.",
+          "context": "Two children, both partners working full time.",
+          "work_done": "Couple sessions mapping the conflict cycle, communication exercises, exploring each partner's family rules.",
+          "course": "The breakthrough came when each described the rules they grew up with.",
+          "outcome_description": "Far fewer arguments and a shared plan for finances.",
+          "areas": [
+            "A13",
+            "A16",
+            "A24"
+          ],
+          "sessions": 15,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T002-C002",
+          "year": 2021,
+          "presenting_concern": "Couple married twelve years, trying to recover after the husband's affair.",
+          "context": "Both wanted to stay together for themselves, not only for the children.",
+          "work_done": "Structured repair process: disclosure, accountability, rebuilding trust.",
+          "course": "The first months were very tense; things eased after a joint holiday.",
+          "outcome_description": "Decided to stay together; trust is rebuilding.",
+          "areas": [
+            "A13",
+            "A17"
+          ],
+          "sessions": 22,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T002-C003",
+          "year": 2023,
+          "presenting_concern": "Family with a fifteen-year-old who stopped going to school.",
+          "context": "Parents separated the year before and communicate badly.",
+          "work_done": "Family sessions, coordination between the parents, gradual return-to-school plan.",
+          "course": "The son returned to school once the parents agreed on rules.",
+          "outcome_description": "Attending school regularly; parents cooperate.",
+          "areas": [
+            "A15",
+            "A14"
+          ],
+          "sessions": 14,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T002-C004",
+          "year": 2022,
+          "presenting_concern": "Blended family with constant conflict between a stepfather and a twelve-year-old.",
+          "context": "Mother caught in the middle.",
+          "work_done": "Family and couple sessions, clarifying roles in the new family.",
+          "course": "Tension dropped after the stepfather stepped back from disciplining.",
+          "outcome_description": "Calmer home, better relationship between stepfather and child.",
+          "areas": [
+            "A15",
+            "A13"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T002-C005",
+          "year": 2024,
+          "presenting_concern": "Couple with no physical intimacy since their baby was born.",
+          "context": "Exhaustion and resentment about the division of childcare.",
+          "work_done": "Couple sessions on resentment, fairer division of tasks, gradual return to intimacy.",
+          "course": "Things shifted after they reorganised night duties.",
+          "outcome_description": "Feel close again and have resumed their sex life.",
+          "areas": [
+            "A13",
+            "A15"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T002-C006",
+          "year": 2021,
+          "presenting_concern": "Woman in her thirties still deeply entangled with her mother.",
+          "context": "Daily phone calls, guilt whenever she sets a limit.",
+          "work_done": "Individual sessions with a systemic lens, mapping family roles, practising limits.",
+          "course": "She held her first firm limit at session nine.",
+          "outcome_description": "More independent; calls her mother when she wants to.",
+          "areas": [
+            "A16",
+            "A20"
+          ],
+          "sessions": 16,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T002-C007",
+          "year": 2023,
+          "presenting_concern": "Couple deciding to separate and wanting to protect their children.",
+          "context": "Two children aged eight and eleven.",
+          "work_done": "Separation counselling, co-parenting plan, how to tell the children.",
+          "course": "They told the children together, as planned.",
+          "outcome_description": "Separated amicably with a working co-parenting arrangement.",
+          "areas": [
+            "A14",
+            "A13",
+            "A15"
+          ],
+          "sessions": 8,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T002-C008",
+          "year": 2024,
+          "presenting_concern": "Couple in their fifties with constant criticism and withdrawal.",
+          "context": "Husband reluctant to attend.",
+          "work_done": "Initial couple sessions.",
+          "course": "The husband stopped attending after four sessions.",
+          "outcome_description": "No change.",
+          "areas": [
+            "A13"
+          ],
+          "sessions": 4,
+          "ending": "dropout",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T002-C009",
+          "year": 2022,
+          "presenting_concern": "Family worried about their sixteen-year-old daughter restricting food.",
+          "context": "Rapid weight loss over a few months.",
+          "work_done": "Family assessment; referral to an eating disorder service.",
+          "course": "Referred after three sessions.",
+          "outcome_description": "The daughter started specialist treatment.",
+          "areas": [
+            "A09",
+            "A15"
+          ],
+          "sessions": 3,
+          "ending": "referred",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T003",
+      "display_name": "Elena Ferri",
+      "is_psychotherapist": true,
+      "birth_year": 1968,
+      "gender": "female",
+      "career_start_year": 1996,
+      "approaches": [
+        "Psychodynamic"
+      ],
+      "practice": {
+        "settings": "Nine years in a hospital palliative care psychology service, then over twenty years of private practice in longer-term therapy.",
+        "populations": "Adults aged 35 to 75, many after the loss of a loved one.",
+        "frequent_work": "Bereavement, midlife transitions, unresolved family-of-origin issues and loss of meaning.",
+        "strongest_work": "Grief that does not ease over time, and people who want to understand patterns rooted in their history, usually over one to two years.",
+        "refer_on": "Acute crises needing intensive care, and substance dependence.",
+        "refer_on_areas": [
+          "A08"
+        ]
+      },
+      "cases": [
+        {
+          "case_id": "T003-C001",
+          "year": 2020,
+          "presenting_concern": "Widow in her sixties unable to return to normal life after her husband's sudden death.",
+          "context": "Children living abroad, few friends nearby.",
+          "work_done": "Grief work, revisiting memories, creating personal rituals.",
+          "course": "The first anniversary of his death became a turning point.",
+          "outcome_description": "Sees friends again and volunteers twice a week.",
+          "areas": [
+            "A21",
+            "A01"
+          ],
+          "sessions": 30,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C002",
+          "year": 2019,
+          "presenting_concern": "Man in his fifties whose father's death reopened old childhood conflicts.",
+          "context": "Long-standing anger towards his father.",
+          "work_done": "Exploring the relationship with his father and its echo in his own life.",
+          "course": "Anger gave way to sadness and then to some acceptance.",
+          "outcome_description": "Feels more at peace with his father's memory.",
+          "areas": [
+            "A21",
+            "A16"
+          ],
+          "sessions": 40,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C003",
+          "year": 2021,
+          "presenting_concern": "Woman in her mid-forties feeling her life has no meaning since her children left home.",
+          "context": "Gave up her career to raise the children.",
+          "work_done": "Exploring identity beyond motherhood, unlived wishes and values.",
+          "course": "She enrolled in a course during the second year.",
+          "outcome_description": "Has new projects and a renewed sense of direction.",
+          "areas": [
+            "A29",
+            "A25",
+            "A01"
+          ],
+          "sessions": 28,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C004",
+          "year": 2022,
+          "presenting_concern": "Woman in her late thirties grieving a pregnancy loss.",
+          "context": "Feels others expect her to move on quickly.",
+          "work_done": "Space for grief, naming the loss, couple's way of mourning.",
+          "course": "Things changed when she and her partner marked the loss together.",
+          "outcome_description": "Grief is still present but no longer overwhelming.",
+          "areas": [
+            "A21"
+          ],
+          "sessions": 20,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C005",
+          "year": 2020,
+          "presenting_concern": "Man in his fifties terrified after a cancer diagnosis.",
+          "context": "In treatment, uncertain prognosis.",
+          "work_done": "Supportive and exploratory work on fear, mortality and priorities.",
+          "course": "He gradually moved from panic to reflection on what matters.",
+          "outcome_description": "Calmer, reconnected with his family and his values.",
+          "areas": [
+            "A12",
+            "A29"
+          ],
+          "sessions": 24,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C006",
+          "year": 2019,
+          "presenting_concern": "Woman around forty repeatedly choosing emotionally unavailable partners.",
+          "context": "Several painful relationships.",
+          "work_done": "Exploring early attachment patterns and how they repeat.",
+          "course": "She recognised the pattern while it was happening in a new relationship.",
+          "outcome_description": "Now in a relationship that feels safe.",
+          "areas": [
+            "A17",
+            "A16"
+          ],
+          "sessions": 45,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C007",
+          "year": 2023,
+          "presenting_concern": "Man in his seventies lonely after retirement and his wife's death.",
+          "context": "Lives alone, little structure to his days.",
+          "work_done": "Grief work combined with rebuilding routines and contacts.",
+          "course": "Joining a walking group was the turning point.",
+          "outcome_description": "Has regular social contact and feels less alone.",
+          "areas": [
+            "A21",
+            "A18",
+            "A25",
+            "A26"
+          ],
+          "sessions": 18,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C008",
+          "year": 2022,
+          "presenting_concern": "Woman in her early thirties devastated by a close friend's sudden death in an accident.",
+          "context": "Intrusive images of the accident scene described to her.",
+          "work_done": "Grief work and processing the shock of the sudden loss.",
+          "course": "Intrusive images faded over the first months.",
+          "outcome_description": "Able to remember her friend with warmth rather than horror.",
+          "areas": [
+            "A21",
+            "A06"
+          ],
+          "sessions": 26,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T003-C009",
+          "year": 2024,
+          "presenting_concern": "Man in his late forties seeking help for persistent low mood.",
+          "context": "Wanted quick practical tools.",
+          "work_done": "Initial exploratory sessions.",
+          "course": "Left after six sessions, finding the approach too slow for him.",
+          "outcome_description": "No change.",
+          "areas": [
+            "A01"
+          ],
+          "sessions": 6,
+          "ending": "dropout",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T004",
+      "display_name": "Luca Marino",
+      "is_psychotherapist": false,
+      "birth_year": 1990,
+      "gender": "male",
+      "career_start_year": 2017,
+      "approaches": [
+        "Humanistic"
+      ],
+      "practice": {
+        "settings": "Five years in a university counselling service, then psychological support on an online platform. I am a psychologist, not a psychotherapist.",
+        "populations": "Students and young workers aged 19 to 30.",
+        "frequent_work": "Study stress, low self-confidence, decisions about studies or career, and loneliness after moving.",
+        "strongest_work": "Short-term support of six to ten sessions for young people who feel stuck or insecure.",
+        "refer_on": "Anything that needs psychotherapy, such as panic attacks, trauma, eating difficulties or depression that seriously affects daily life.",
+        "refer_on_areas": [
+          "A03",
+          "A06",
+          "A09",
+          "A01"
+        ]
+      },
+      "cases": [
+        {
+          "case_id": "T004-C001",
+          "year": 2022,
+          "presenting_concern": "Student in his early twenties with very low self-confidence, always comparing himself to peers.",
+          "context": "Studying medicine in a competitive environment.",
+          "work_done": "Person-centred support, noticing strengths, reducing comparisons on social media.",
+          "course": "He started to acknowledge his own progress around session five.",
+          "outcome_description": "Feels more confident and less driven by comparison.",
+          "areas": [
+            "A27"
+          ],
+          "sessions": 8,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T004-C002",
+          "year": 2023,
+          "presenting_concern": "Engineering student unsure whether to drop out.",
+          "context": "Fear of disappointing his parents.",
+          "work_done": "Clarifying wishes and values, weighing options, planning a conversation with his parents.",
+          "course": "Talking to his parents was the decisive step.",
+          "outcome_description": "Switched to a degree he enjoys.",
+          "areas": [
+            "A29",
+            "A23"
+          ],
+          "sessions": 6,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T004-C003",
+          "year": 2023,
+          "presenting_concern": "Young worker overloaded because she cannot say no to colleagues.",
+          "context": "First job in a small agency.",
+          "work_done": "Practising assertive responses, role-play, clarifying priorities.",
+          "course": "She refused an extra task for the first time at session four.",
+          "outcome_description": "Workload under control, feels respected.",
+          "areas": [
+            "A20",
+            "A22"
+          ],
+          "sessions": 8,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T004-C004",
+          "year": 2021,
+          "presenting_concern": "Exchange student feeling very lonely in a new city.",
+          "context": "Arrived a few months earlier, does not speak the language well.",
+          "work_done": "Support with loneliness, small steps to build contacts.",
+          "course": "Joining a language exchange group changed things.",
+          "outcome_description": "Has a small circle of friends.",
+          "areas": [
+            "A18",
+            "A25"
+          ],
+          "sessions": 6,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T004-C005",
+          "year": 2022,
+          "presenting_concern": "Student procrastinating on his thesis for months.",
+          "context": "Final deadline approaching.",
+          "work_done": "Breaking work into small steps, weekly goals, working on fear of judgement.",
+          "course": "Steady progress once he showed a first draft to his supervisor.",
+          "outcome_description": "Submitted his thesis on time.",
+          "areas": [
+            "A26",
+            "A23"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T004-C006",
+          "year": 2024,
+          "presenting_concern": "First-year student very homesick, low mood, skipping classes.",
+          "context": "Moved far from home.",
+          "work_done": "Assessment; referral to psychotherapy because of severity.",
+          "course": "Referred after two sessions.",
+          "outcome_description": "Started psychotherapy with a colleague.",
+          "areas": [
+            "A01",
+            "A25",
+            "A18",
+            "A23"
+          ],
+          "sessions": 2,
+          "ending": "referred",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T004-C007",
+          "year": 2023,
+          "presenting_concern": "Young woman in her late twenties wanting to understand what she wants from life.",
+          "context": "Stable job that feels empty.",
+          "work_done": "Exploring wishes, values and possible directions.",
+          "course": "She identified two concrete projects by session six.",
+          "outcome_description": "Started a part-time course in a field she cares about.",
+          "areas": [
+            "A29"
+          ],
+          "sessions": 8,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T004-C008",
+          "year": 2024,
+          "presenting_concern": "Student with low self-esteem.",
+          "context": "Exam period.",
+          "work_done": "First session and goal setting.",
+          "course": "Stopped after two sessions.",
+          "outcome_description": "No change.",
+          "areas": [
+            "A27"
+          ],
+          "sessions": 2,
+          "ending": "dropout",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T005",
+      "display_name": "Sara Conti",
+      "is_psychotherapist": true,
+      "birth_year": 1985,
+      "gender": "female",
+      "career_start_year": 2012,
+      "approaches": [
+        "EMDR",
+        "CBT"
+      ],
+      "practice": {
+        "settings": "Six years at a trauma treatment centre and emergency psychology work after an earthquake, then private practice.",
+        "populations": "Adults aged 20 to 60 after accidents, assault or disasters.",
+        "frequent_work": "Trauma after accidents and violence, panic attacks, and obsessive-compulsive difficulties.",
+        "strongest_work": "Trauma linked to a specific event and panic attacks, usually within 10 to 16 sessions.",
+        "refer_on": "Active substance dependence, which needs to be addressed first, and couples work.",
+        "refer_on_areas": [
+          "A08"
+        ]
+      },
+      "cases": [
+        {
+          "case_id": "T005-C001",
+          "year": 2022,
+          "presenting_concern": "Man in his mid-thirties with flashbacks after a car accident, unable to drive.",
+          "context": "Needs the car for work.",
+          "work_done": "Trauma processing with EMDR, then graded return to driving.",
+          "course": "Flashbacks faded after the fourth processing session.",
+          "outcome_description": "Drives to work again; occasional mild tension.",
+          "areas": [
+            "A06",
+            "A03"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T005-C002",
+          "year": 2021,
+          "presenting_concern": "Woman in her late twenties with nightmares and constant alertness after an assault.",
+          "context": "Moved flat after the event.",
+          "work_done": "Stabilisation, trauma processing, sleep routines.",
+          "course": "Nightmares became rare after two months.",
+          "outcome_description": "Sleeps well and feels safe going out.",
+          "areas": [
+            "A06",
+            "A10"
+          ],
+          "sessions": 16,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T005-C003",
+          "year": 2023,
+          "presenting_concern": "Woman around forty with panic attacks in supermarkets.",
+          "context": "Avoiding shops for a year.",
+          "work_done": "Psychoeducation on panic, interoceptive and in-person exposure.",
+          "course": "Shopping alone at session seven was the turning point.",
+          "outcome_description": "Shops without panic attacks.",
+          "areas": [
+            "A03"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T005-C004",
+          "year": 2022,
+          "presenting_concern": "Man around thirty spending three hours a day checking locks and appliances.",
+          "context": "Late for work almost daily.",
+          "work_done": "Exposure with response prevention, work on responsibility beliefs.",
+          "course": "Checking dropped steadily after the first month of exposure.",
+          "outcome_description": "Checks once before leaving, on time for work.",
+          "areas": [
+            "A07"
+          ],
+          "sessions": 20,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T005-C005",
+          "year": 2019,
+          "presenting_concern": "Earthquake survivor in her fifties unable to sleep inside her house.",
+          "context": "House repaired but feels unsafe.",
+          "work_done": "Trauma processing and gradual return to sleeping indoors.",
+          "course": "She slept a full night at home by session ten.",
+          "outcome_description": "Sleeps at home and feels safe again.",
+          "areas": [
+            "A06",
+            "A10"
+          ],
+          "sessions": 14,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T005-C006",
+          "year": 2020,
+          "presenting_concern": "Woman in her early thirties emotionally numb after childhood abuse.",
+          "context": "Difficulty feeling anything in relationships.",
+          "work_done": "Long stabilisation phase, emotion regulation skills, then trauma processing.",
+          "course": "Feelings returned gradually in the second year.",
+          "outcome_description": "Feels emotions again and is building close relationships.",
+          "areas": [
+            "A06",
+            "A05"
+          ],
+          "sessions": 35,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T005-C007",
+          "year": 2023,
+          "presenting_concern": "Young man with intense fears of contamination.",
+          "context": "Washing for hours daily.",
+          "work_done": "Exposure with response prevention.",
+          "course": "Partial progress, then motivation dropped.",
+          "outcome_description": "Small improvement, below what was hoped.",
+          "areas": [
+            "A07"
+          ],
+          "sessions": 18,
+          "ending": "completed",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T005-C008",
+          "year": 2024,
+          "presenting_concern": "Woman in her forties with trauma symptoms and heavy drinking.",
+          "context": "Drinking to manage nightmares.",
+          "work_done": "Assessment; referral to an addiction service before trauma work.",
+          "course": "Referred after three sessions.",
+          "outcome_description": "Started addiction treatment.",
+          "areas": [
+            "A06",
+            "A08"
+          ],
+          "sessions": 3,
+          "ending": "referred",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T006",
+      "display_name": "Davide Greco",
+      "is_psychotherapist": true,
+      "birth_year": 1979,
+      "gender": "male",
+      "career_start_year": 2008,
+      "approaches": [
+        "CBT",
+        "Motivational interviewing"
+      ],
+      "practice": {
+        "settings": "Ten years in a public addiction service, then private practice.",
+        "populations": "Adults aged 25 to 60 with alcohol, cocaine, cannabis or gambling problems, and people struggling with anger.",
+        "frequent_work": "Problem drinking, gambling, cannabis use, compulsive gaming and anger outbursts.",
+        "strongest_work": "People who are unsure about changing: building motivation, cutting down or quitting, and preventing relapse.",
+        "refer_on": "Medical detoxification, which I refer to medical services, and eating difficulties.",
+        "refer_on_areas": [
+          "A09"
+        ]
+      },
+      "cases": [
+        {
+          "case_id": "T006-C001",
+          "year": 2022,
+          "presenting_concern": "Man in his mid-forties drinking every day; his wife is threatening to leave.",
+          "context": "Drinks to cope with work stress.",
+          "work_done": "Motivational work, drinking diary, coping alternatives, couple session.",
+          "course": "He chose abstinence after session six.",
+          "outcome_description": "Sober for eight months; marriage stabilising.",
+          "areas": [
+            "A08",
+            "A13"
+          ],
+          "sessions": 20,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T006-C002",
+          "year": 2021,
+          "presenting_concern": "Man in his early thirties with large gambling debts.",
+          "context": "Hid the debts from his partner.",
+          "work_done": "Motivational work, blocking access, debt plan, relapse prevention.",
+          "course": "Telling his partner was the turning point.",
+          "outcome_description": "No gambling for a year, repaying debts.",
+          "areas": [
+            "A08",
+            "A24"
+          ],
+          "sessions": 18,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T006-C003",
+          "year": 2023,
+          "presenting_concern": "Woman in her late thirties using cocaine at weekends.",
+          "context": "Social circle where use is normal.",
+          "work_done": "Motivation, trigger analysis, changing routines.",
+          "course": "Changing her weekend plans made the difference.",
+          "outcome_description": "No use for six months.",
+          "areas": [
+            "A08"
+          ],
+          "sessions": 24,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T006-C004",
+          "year": 2022,
+          "presenting_concern": "Man in his late twenties shouting and slamming doors during arguments with his partner.",
+          "context": "Partner considering ending the relationship.",
+          "work_done": "Anger awareness, time-out strategies, communication skills.",
+          "course": "Outbursts became rare after the second month.",
+          "outcome_description": "Handles disagreements calmly most of the time.",
+          "areas": [
+            "A05",
+            "A13"
+          ],
+          "sessions": 14,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T006-C005",
+          "year": 2023,
+          "presenting_concern": "Man around fifty smoking cannabis every night to fall asleep.",
+          "context": "Unable to sleep without it.",
+          "work_done": "Gradual reduction plan, sleep strategies.",
+          "course": "Sleep was poor for a few weeks, then improved.",
+          "outcome_description": "Stopped cannabis and sleeps reasonably well.",
+          "areas": [
+            "A08",
+            "A10"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T006-C006",
+          "year": 2024,
+          "presenting_concern": "Woman in her early forties drinking heavily after her divorce.",
+          "context": "Lives alone, isolated.",
+          "work_done": "Motivational work and early relapse prevention.",
+          "course": "Relapsed and stopped attending after seven sessions.",
+          "outcome_description": "No lasting change.",
+          "areas": [
+            "A08",
+            "A14",
+            "A18"
+          ],
+          "sessions": 7,
+          "ending": "dropout",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T006-C007",
+          "year": 2022,
+          "presenting_concern": "Man in his mid-thirties with road rage and frequent conflicts at work.",
+          "context": "Received a warning from his employer.",
+          "work_done": "Anger triggers, cognitive work on hostility, practising responses.",
+          "course": "The workplace conflicts stopped first.",
+          "outcome_description": "No further incidents at work or on the road.",
+          "areas": [
+            "A05",
+            "A19"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T006-C008",
+          "year": 2023,
+          "presenting_concern": "Young man gaming ten hours a day who lost his job.",
+          "context": "Lives with his parents.",
+          "work_done": "Motivation, structured daily routine, alternative activities.",
+          "course": "Getting a part-time job was the turning point.",
+          "outcome_description": "Games about an hour a day and works part time.",
+          "areas": [
+            "A08",
+            "A26"
+          ],
+          "sessions": 16,
+          "ending": "completed",
+          "outcome": "improved"
+        }
+      ]
+    },
+    {
+      "id": "T007",
+      "display_name": "Chiara Moretti",
+      "is_psychotherapist": true,
+      "birth_year": 1987,
+      "gender": "female",
+      "career_start_year": 2014,
+      "approaches": [
+        "Schema therapy",
+        "CBT"
+      ],
+      "practice": {
+        "settings": "Seven years in an eating disorder day clinic, then private practice.",
+        "populations": "Young adults aged 18 to 40, mostly women.",
+        "frequent_work": "Binge eating, restrictive eating, purging, body dissatisfaction, perfectionism and harsh self-criticism.",
+        "strongest_work": "Binge eating and body image, and deep self-criticism using schema work.",
+        "refer_on": "Medically unstable low weight, which needs inpatient care, and couples therapy.",
+        "refer_on_areas": []
+      },
+      "cases": [
+        {
+          "case_id": "T007-C001",
+          "year": 2022,
+          "presenting_concern": "Woman in her mid-twenties bingeing most evenings.",
+          "context": "Living alone, stressful first job.",
+          "work_done": "Regular eating plan, trigger analysis, work on self-criticism after binges.",
+          "course": "Binges dropped once regular meals were established.",
+          "outcome_description": "No binges for three months.",
+          "areas": [
+            "A09",
+            "A27"
+          ],
+          "sessions": 20,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T007-C002",
+          "year": 2021,
+          "presenting_concern": "Nineteen-year-old woman restricting food severely.",
+          "context": "Treated together with the clinic's medical team.",
+          "work_done": "Weight restoration support, work on perfectionism and control.",
+          "course": "Slow progress over a year, with one setback.",
+          "outcome_description": "Healthy weight, eating flexibly.",
+          "areas": [
+            "A09",
+            "A28"
+          ],
+          "sessions": 40,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T007-C003",
+          "year": 2023,
+          "presenting_concern": "Man around thirty unhappy with his body and exercising compulsively.",
+          "context": "Spends hours at the gym every day.",
+          "work_done": "Body image work, reducing compulsive exercise, broadening self-worth.",
+          "course": "Taking a week off the gym without anxiety was the turning point.",
+          "outcome_description": "Exercises moderately and feels better in his body.",
+          "areas": [
+            "A27",
+            "A09"
+          ],
+          "sessions": 16,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T007-C004",
+          "year": 2020,
+          "presenting_concern": "Woman in her mid-thirties who never feels good enough.",
+          "context": "Successful career, constant inner criticism.",
+          "work_done": "Schema work on the inner critic, self-compassion.",
+          "course": "She began to answer her inner critic around the sixth month.",
+          "outcome_description": "Much kinder to herself; less anxious about mistakes.",
+          "areas": [
+            "A27",
+            "A28"
+          ],
+          "sessions": 30,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T007-C005",
+          "year": 2023,
+          "presenting_concern": "Woman in her late twenties eating emotionally under work stress.",
+          "context": "Long hours, eating at her desk.",
+          "work_done": "Emotion regulation, regular meals, stress management.",
+          "course": "Improved quickly once she took real lunch breaks.",
+          "outcome_description": "Emotional eating rare.",
+          "areas": [
+            "A09",
+            "A22"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T007-C006",
+          "year": 2022,
+          "presenting_concern": "Woman in her early twenties vomiting after meals.",
+          "context": "Secretive about it for years.",
+          "work_done": "Cognitive behavioural work on eating, shame and body image.",
+          "course": "Purging stopped gradually over four months.",
+          "outcome_description": "No purging for five months.",
+          "areas": [
+            "A09"
+          ],
+          "sessions": 25,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T007-C007",
+          "year": 2024,
+          "presenting_concern": "Woman around forty ashamed of weight gain after pregnancy.",
+          "context": "Avoids mirrors and photos.",
+          "work_done": "Body image work, self-compassion, flexible eating.",
+          "course": "Taking family photos again was a milestone.",
+          "outcome_description": "Accepts her body more and eats without guilt.",
+          "areas": [
+            "A09",
+            "A27"
+          ],
+          "sessions": 14,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T007-C008",
+          "year": 2023,
+          "presenting_concern": "Eighteen-year-old woman at very low weight.",
+          "context": "Medically at risk.",
+          "work_done": "Assessment; referral to inpatient care.",
+          "course": "Referred after two sessions.",
+          "outcome_description": "Admitted to an inpatient programme.",
+          "areas": [
+            "A09"
+          ],
+          "sessions": 2,
+          "ending": "referred",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T007-C009",
+          "year": 2024,
+          "presenting_concern": "Woman in her early thirties with intense perfectionism at work.",
+          "context": "Very busy schedule.",
+          "work_done": "Initial sessions on perfectionism.",
+          "course": "Stopped after five sessions.",
+          "outcome_description": "No change.",
+          "areas": [
+            "A28"
+          ],
+          "sessions": 5,
+          "ending": "dropout",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T008",
+      "display_name": "Alex Ricci",
+      "is_psychotherapist": true,
+      "birth_year": 1992,
+      "gender": "non_binary",
+      "career_start_year": 2018,
+      "approaches": [
+        "Gestalt",
+        "Humanistic"
+      ],
+      "practice": {
+        "settings": "Four years in an LGBTQ+ community counselling centre, then private practice; postgraduate training in clinical sexology.",
+        "populations": "Adults aged 20 to 45, many LGBTQ+.",
+        "frequent_work": "Sexual difficulties, fear of intimacy, coming out to family and figuring out one's own wishes.",
+        "strongest_work": "Sexual difficulties and difficulties letting people get close.",
+        "refer_on": "Addictions and severe trauma that needs specialised trauma therapy.",
+        "refer_on_areas": [
+          "A08",
+          "A06"
+        ]
+      },
+      "cases": [
+        {
+          "case_id": "T008-C001",
+          "year": 2022,
+          "presenting_concern": "Man in his early thirties with erection difficulties driven by performance anxiety.",
+          "context": "New relationship.",
+          "work_done": "Psychoeducation, sensate focus exercises, work on performance pressure.",
+          "course": "Anxiety dropped once he shared it with his partner.",
+          "outcome_description": "No longer has difficulties.",
+          "areas": [
+            "A11"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T008-C002",
+          "year": 2023,
+          "presenting_concern": "Woman in her late twenties with pain during sex.",
+          "context": "Avoiding intimacy with her partner.",
+          "work_done": "Body awareness, gradual exercises, couple communication, coordination with her gynaecologist.",
+          "course": "Gradual progress over three months.",
+          "outcome_description": "Sex is no longer painful.",
+          "areas": [
+            "A11",
+            "A13"
+          ],
+          "sessions": 14,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T008-C003",
+          "year": 2021,
+          "presenting_concern": "Young man in his mid-twenties afraid of coming out to his parents.",
+          "context": "Conservative family.",
+          "work_done": "Exploring fears, self-acceptance, planning the conversation.",
+          "course": "He came out to his mother first, at session eight.",
+          "outcome_description": "Out to his family; relationship with his mother closer.",
+          "areas": [
+            "A30",
+            "A16"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T008-C004",
+          "year": 2022,
+          "presenting_concern": "Woman in her mid-thirties who pulls away whenever someone gets close.",
+          "context": "Several relationships ended at the same point.",
+          "work_done": "Exploring fear of closeness, staying with feelings in the moment.",
+          "course": "She noticed herself pulling away during a session and stayed.",
+          "outcome_description": "In a relationship for a year, able to stay close.",
+          "areas": [
+            "A17"
+          ],
+          "sessions": 20,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T008-C005",
+          "year": 2023,
+          "presenting_concern": "Person in their late twenties unsure what they want in relationships and in life.",
+          "context": "Recently out of a long relationship.",
+          "work_done": "Exploring desires, values and identity.",
+          "course": "Clarity grew over the second half of therapy.",
+          "outcome_description": "Clearer about what they want and acting on it.",
+          "areas": [
+            "A29",
+            "A17",
+            "A14"
+          ],
+          "sessions": 15,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T008-C006",
+          "year": 2024,
+          "presenting_concern": "Couple of two women with very different levels of sexual desire.",
+          "context": "Growing distance between them.",
+          "work_done": "Couple sessions on desire, communication and expectations.",
+          "course": "Talking openly about desire eased the pressure.",
+          "outcome_description": "Satisfied with their intimacy.",
+          "areas": [
+            "A11",
+            "A13"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T008-C007",
+          "year": 2023,
+          "presenting_concern": "Man around forty with compulsive pornography use.",
+          "context": "Affecting his relationship and work.",
+          "work_done": "Assessment; referral to an addiction specialist.",
+          "course": "Referred after three sessions.",
+          "outcome_description": "Started specialised treatment.",
+          "areas": [
+            "A08",
+            "A11"
+          ],
+          "sessions": 3,
+          "ending": "referred",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T008-C008",
+          "year": 2024,
+          "presenting_concern": "Woman in her early thirties wanting to feel closer to people.",
+          "context": "Recently moved city.",
+          "work_done": "First sessions.",
+          "course": "Stopped after three sessions.",
+          "outcome_description": "No change.",
+          "areas": [
+            "A17",
+            "A18"
+          ],
+          "sessions": 3,
+          "ending": "dropout",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T009",
+      "display_name": "Francesca Galli",
+      "is_psychotherapist": true,
+      "birth_year": 1972,
+      "gender": "female",
+      "career_start_year": 2002,
+      "approaches": [
+        "Transactional analysis"
+      ],
+      "practice": {
+        "settings": "Over twenty years of private practice and workplace counselling programmes for companies.",
+        "populations": "Adults aged 30 to 60.",
+        "frequent_work": "People-pleasing and difficulty saying no, conflicts at work, couple dynamics and emotional overwhelm.",
+        "strongest_work": "People caught in recurring relationship patterns, such as always rescuing others or feeling treated unfairly.",
+        "refer_on": "Eating difficulties, addictions and severe obsessive-compulsive difficulties.",
+        "refer_on_areas": [
+          "A09",
+          "A08",
+          "A07"
+        ]
+      },
+      "cases": [
+        {
+          "case_id": "T009-C001",
+          "year": 2022,
+          "presenting_concern": "Woman in her early forties who always says yes and is exhausted.",
+          "context": "Caring for everyone at work and at home.",
+          "work_done": "Recognising the people-pleasing pattern, practising saying no, redistributing tasks.",
+          "course": "Saying no to her boss for the first time was the turning point.",
+          "outcome_description": "More energy, fairer workload.",
+          "areas": [
+            "A20",
+            "A22"
+          ],
+          "sessions": 16,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T009-C002",
+          "year": 2021,
+          "presenting_concern": "Man in his late thirties feeling humiliated by his boss.",
+          "context": "Has been in the same team for ten years.",
+          "work_done": "Understanding the pattern, assertive communication, managing anger.",
+          "course": "A calm, direct conversation with his boss changed the relationship.",
+          "outcome_description": "Relationship with his boss workable; much less anger.",
+          "areas": [
+            "A19",
+            "A05"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T009-C003",
+          "year": 2020,
+          "presenting_concern": "Woman around fifty always ending up as the rescuer in relationships.",
+          "context": "Several partners with problems she tried to fix.",
+          "work_done": "Exploring the rescuer role and its roots.",
+          "course": "She recognised the role in a new friendship and stepped back.",
+          "outcome_description": "Relationships feel more balanced.",
+          "areas": [
+            "A13",
+            "A20",
+            "A16"
+          ],
+          "sessions": 24,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T009-C004",
+          "year": 2023,
+          "presenting_concern": "Man in his mid-forties with angry outbursts at home.",
+          "context": "Children scared of him.",
+          "work_done": "Emotion awareness, recognising early signs, repairing with the family.",
+          "course": "Outbursts dropped after he started taking breaks.",
+          "outcome_description": "Calmer at home; children more relaxed.",
+          "areas": [
+            "A05",
+            "A15"
+          ],
+          "sessions": 18,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T009-C005",
+          "year": 2022,
+          "presenting_concern": "Woman in her mid-thirties in conflict with her sister after an inheritance.",
+          "context": "Family gatherings have become tense.",
+          "work_done": "Understanding both positions, preparing a conversation.",
+          "course": "A mediated family meeting eased the conflict.",
+          "outcome_description": "Back on speaking terms with her sister.",
+          "areas": [
+            "A16"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T009-C006",
+          "year": 2023,
+          "presenting_concern": "Shy man in his early thirties unable to voice his opinions in meetings.",
+          "context": "Overlooked for promotion.",
+          "work_done": "Assertiveness practice, work on fear of judgement.",
+          "course": "He presented his own proposal at session ten.",
+          "outcome_description": "Speaks up regularly and was promoted.",
+          "areas": [
+            "A20",
+            "A04"
+          ],
+          "sessions": 14,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T009-C007",
+          "year": 2024,
+          "presenting_concern": "Woman in her late forties overwhelmed by emotions, crying at work.",
+          "context": "Reorganisation at her company.",
+          "work_done": "Emotion regulation, naming feelings, setting limits.",
+          "course": "Steady improvement once she understood her triggers.",
+          "outcome_description": "Rarely overwhelmed; handles stress at work better.",
+          "areas": [
+            "A05",
+            "A22"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T009-C008",
+          "year": 2023,
+          "presenting_concern": "Woman in her late thirties with intense jealousy in her relationship.",
+          "context": "Partner feels controlled.",
+          "work_done": "Exploring jealousy and insecurity.",
+          "course": "Little change over nine sessions.",
+          "outcome_description": "No clear change.",
+          "areas": [
+            "A13"
+          ],
+          "sessions": 9,
+          "ending": "completed",
+          "outcome": "no_change"
+        }
+      ]
+    },
+    {
+      "id": "T010",
+      "display_name": "Paolo Testa",
+      "is_psychotherapist": true,
+      "birth_year": 1964,
+      "gender": "male",
+      "career_start_year": 1992,
+      "approaches": [
+        "Brief strategic"
+      ],
+      "practice": {
+        "settings": "Twenty-five years of private practice and a long collaboration with a pain clinic.",
+        "populations": "Adults of all ages.",
+        "frequent_work": "Panic attacks, phobias, insomnia, coping with chronic pain and constant tension.",
+        "strongest_work": "Brief therapy, usually under ten sessions, for panic and phobias.",
+        "refer_on": "Long-term personality work, couples and adolescents.",
+        "refer_on_areas": []
+      },
+      "cases": [
+        {
+          "case_id": "T010-C001",
+          "year": 2023,
+          "presenting_concern": "Man in his early forties afraid of flying.",
+          "context": "Needs to travel for work.",
+          "work_done": "Brief strategic techniques, gradual exposure, managing anticipatory anxiety.",
+          "course": "He took a short flight at session four.",
+          "outcome_description": "Flies for work without avoiding trips.",
+          "areas": [
+            "A03"
+          ],
+          "sessions": 5,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T010-C002",
+          "year": 2022,
+          "presenting_concern": "Woman in her late thirties with panic attacks when driving on the motorway.",
+          "context": "Avoids motorways completely.",
+          "work_done": "Paradoxical prescriptions and gradual exposure.",
+          "course": "Drove a motorway stretch alone by session five.",
+          "outcome_description": "Drives on motorways again.",
+          "areas": [
+            "A03"
+          ],
+          "sessions": 7,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T010-C003",
+          "year": 2021,
+          "presenting_concern": "Man around sixty with chronic back pain, irritable and tense.",
+          "context": "Pain for years despite medical treatment.",
+          "work_done": "Pain coping strategies, relaxation, refocusing attention.",
+          "course": "Tension and irritability dropped first, then pain interfered less.",
+          "outcome_description": "Pain still present but much less limiting.",
+          "areas": [
+            "A12",
+            "A02"
+          ],
+          "sessions": 10,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T010-C004",
+          "year": 2022,
+          "presenting_concern": "Woman in her mid-fifties lying awake with worries.",
+          "context": "Recent family worries.",
+          "work_done": "Worry scheduling, relaxation before bed.",
+          "course": "Sleep improved within three weeks.",
+          "outcome_description": "Sleeps through most nights.",
+          "areas": [
+            "A10",
+            "A02"
+          ],
+          "sessions": 6,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T010-C005",
+          "year": 2023,
+          "presenting_concern": "Woman around thirty terrified of needles before surgery.",
+          "context": "Surgery scheduled in two months.",
+          "work_done": "Brief exposure and coping techniques.",
+          "course": "Managed a blood test calmly at session three.",
+          "outcome_description": "Had her surgery without panic.",
+          "areas": [
+            "A03",
+            "A12"
+          ],
+          "sessions": 4,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T010-C006",
+          "year": 2024,
+          "presenting_concern": "Man in his late forties constantly tense and unable to relax.",
+          "context": "Running his own business.",
+          "work_done": "Relaxation training, restructuring his day.",
+          "course": "Felt the difference once he scheduled real breaks.",
+          "outcome_description": "Much calmer and sleeps better.",
+          "areas": [
+            "A02",
+            "A22"
+          ],
+          "sessions": 8,
+          "ending": "completed",
+          "outcome": "improved"
+        },
+        {
+          "case_id": "T010-C007",
+          "year": 2021,
+          "presenting_concern": "Woman in her mid-sixties with widespread chronic pain and low mood.",
+          "context": "Pain for over ten years.",
+          "work_done": "Pain coping and activity pacing.",
+          "course": "Limited progress.",
+          "outcome_description": "No clear change.",
+          "areas": [
+            "A12",
+            "A01"
+          ],
+          "sessions": 12,
+          "ending": "completed",
+          "outcome": "no_change"
+        },
+        {
+          "case_id": "T010-C008",
+          "year": 2022,
+          "presenting_concern": "Man in his mid-thirties avoiding lifts because of claustrophobia.",
+          "context": "Works on the tenth floor.",
+          "work_done": "Gradual exposure and brief strategic techniques.",
+          "course": "Rode the lift with the therapist at session three.",
+          "outcome_description": "Uses lifts daily.",
+          "areas": [
+            "A03"
+          ],
+          "sessions": 5,
+          "ending": "completed",
+          "outcome": "improved"
+        }
+      ]
+    }
+  ]
+}

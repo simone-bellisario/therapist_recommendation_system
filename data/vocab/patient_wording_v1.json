@@ -1,0 +1,50 @@
+{
+  "version": "1.1",
+  "language": "en",
+  "notes": [
+    "Patients never see area ids, area names or diagnostic terms. This file holds the words they see instead.",
+    "areas: every scorable area of areas_v2.json, worded to follow 'Experience with'.",
+    "case_terms: replacements applied to the text of a past case before it is shown."
+  ],
+  "areas": {
+    "A01": "low mood",
+    "A02": "constant worry or tension",
+    "A03": "strong fears",
+    "A04": "fear of being judged",
+    "A05": "handling strong emotions",
+    "A06": "very distressing events",
+    "A07": "unwanted thoughts or habits that are hard to stop",
+    "A08": "drinking, drugs or other habits that are hard to control",
+    "A09": "difficulties with eating",
+    "A10": "sleep problems",
+    "A11": "sexual difficulties",
+    "A12": "living with pain or illness",
+    "A13": "difficulties with a partner",
+    "A14": "separation or divorce",
+    "A15": "pregnancy, children or home life",
+    "A16": "relationships with parents or siblings",
+    "A17": "letting other people get close",
+    "A18": "loneliness",
+    "A19": "conflicts at work or with friends",
+    "A20": "saying no or speaking up",
+    "A21": "losing a loved one",
+    "A22": "stress and exhaustion at work",
+    "A23": "pressure in studies or exams",
+    "A24": "money, housing or practical worries",
+    "A25": "moving or big life changes",
+    "A26": "daily routines and getting started",
+    "A27": "self-worth or feeling comfortable in your body",
+    "A28": "perfectionism",
+    "A29": "finding direction or meaning",
+    "A30": "sexual orientation, gender or cultural background"
+  },
+  "case_terms": {
+    "panic attacks": "sudden moments of intense fear",
+    "panic-like episodes": "sudden moments of intense fear",
+    "flashbacks": "sudden, vivid memories",
+    "claustrophobia": "a fear of closed spaces",
+    "intense fears of contamination": "an intense fear of germs",
+    "exercising compulsively": "feeling unable to stop exercising",
+    "trauma symptoms": "distress after painful events"
+  }
+}

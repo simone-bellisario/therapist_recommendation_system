@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#2F6B5E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF4F1"
+textColor = "#1F2A27"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Only this computer can open the app. Remove this line to host it online.
+address = "localhost"
+showEmailPrompt = false
+
+[client]
+toolbarMode = "minimal"
