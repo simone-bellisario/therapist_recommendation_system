@@ -126,7 +126,7 @@ A few files are placeholders for later steps, such as `scripts/evaluate.py` and 
 
 ## Sources and license
 
-The areas, their definitions and the example sentences were written for this project. The Bern Inventory of Treatment Goals (Grosse Holtforth & Grawe, 2002) was background reading. See [DATA_LICENSES.md](DATA_LICENSES.md) for all sources.
+The areas, their definitions and the example sentences were written for this project.
 
 The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE). You can use, change and share it for noncommercial purposes only. It comes as is, without warranty or liability, as far as the law allows.
 
@@ -134,7 +134,6 @@ The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE). You can u
 
 - Constantino, M. J., Boswell, J. F., Coyne, A. E., Swales, T. P., & Kraus, D. R. (2021). Effect of matching therapists to patients vs assignment as usual on adult psychotherapy outcomes: A randomized clinical trial. *JAMA Psychiatry, 78*(9), 960–969. https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2780658
 - Flückiger, C., Del Re, A. C., Wampold, B. E., & Horvath, A. O. (2018). The alliance in adult psychotherapy: A meta-analytic synthesis. *Psychotherapy, 55*(4), 316–340. https://doi.org/10.1037/pst0000172
-- Grosse Holtforth, M., & Grawe, K. (2002). Bern Inventory of Treatment Goals: Part 1. Development and first application of a taxonomy of treatment goal themes. *Psychotherapy Research, 12*(1), 79–99. https://doi.org/10.1080/713869618
 - Johns, R. G., Barkham, M., Kellett, S., & Saxon, D. (2019). A systematic review of therapist effects: A critical narrative update and refinement to Baldwin and Imel's (2013) review. *Clinical Psychology Review, 67*, 78–93. https://doi.org/10.1016/j.cpr.2018.08.004
 - Psychology Today. (n.d.). *Find a therapist: Therapists in New York, NY*. Retrieved December 2026, from https://www.psychologytoday.com/us/therapists/ny/new-york
 - Swift, J. K., Callahan, J. L., Cooper, M., & Parkin, S. R. (2018). The impact of accommodating client preference in psychotherapy: A meta-analysis. *Journal of Clinical Psychology, 74*(11), 1924–1937. https://doi.org/10.1002/jclp.22680
